@@ -1,9 +1,24 @@
-# UART Communication System (Verilog)
+# UART Communication System 
 
 This project implements a **UART (Universal Asynchronous Receiver and Transmitter)** communication system in Verilog HDL.  
 UART is a widely used protocol for **serial communication** between digital devices such as FPGAs, microcontrollers, and PCs.
 
 ---
+
+## 📌 Cite this paper
+
+```bibtex
+@INPROCEEDINGS{11451589,
+  author={Patel, Hilay and Tandon, Madhav and Patel, Mahesh A.},
+  booktitle={2025 IEEE International Conference on Electrical, Electronics, Communication and Computers (ELEXCOM)}, 
+  title={Pioneering Robust UART Systems Leveraging Riccati Based Sampling for Superior Bit Error Rate Performance}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-5},
+  doi={10.1109/ELEXCOM67950.2025.11451589}}
+
+```
 
 ## 📖 Project Overview
 
